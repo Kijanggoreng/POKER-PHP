@@ -5,7 +5,8 @@
 14 AI characters · difficulty 1&ndash;10 (level 10 is a no-mercy solver) · a coach that teaches · 10 languages · installable PWA</p>
 
 <p align="center">
-<a href="https://github.com/Kijanggorreng/poker/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Kijanggorreng/poker/actions/workflows/ci.yml/badge.svg"></a>
+<a href="https://github.com/Kijanggorreng/POKER-PHP/actions/workflows/ci.yml">
+<img alt="CI" src="https://github.com/Kijanggorreng/POKER-PHP/actions/workflows/ci.yml/badge.svg"></a>
 <img alt="PHP 8.2+" src="https://img.shields.io/badge/PHP-8.2%2B-777bb4?logo=php&logoColor=white">
 <img alt="Vanilla JS" src="https://img.shields.io/badge/JavaScript-vanilla-f7df1e?logo=javascript&logoColor=black">
 <img alt="No dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-2ea44f">
@@ -94,8 +95,8 @@ Range reading starts at level 5 and gets sharper every level. **Level 10** (the 
 ## Quick start
 
 ```bash
-git clone https://github.com/Kijanggorreng/poker.git
-cd poker
+git clone https://github.com/Kijanggorreng/POKER-PHP.git
+cd POKER-PHP
 php -S localhost:8000          # PHP 8.2+, nothing to install
 ```
 Open <http://localhost:8000/main.php>.
