@@ -5,8 +5,8 @@
 14 AI characters · difficulty 1&ndash;10 (level 10 is a no-mercy solver) · a coach that teaches · 10 languages · installable PWA</p>
 
 <p align="center">
-<a href="https://github.com/Kijanggorreng/POKER-PHP/actions/workflows/ci.yml">
-<img alt="CI" src="https://github.com/Kijanggorreng/POKER-PHP/actions/workflows/ci.yml/badge.svg"></a>
+<a href="https://github.com/Kijanggoreng/POKER-PHP/actions/workflows/ci.yml">
+<img alt="CI" src="https://github.com/Kijanggoreng/POKER-PHP/actions/workflows/ci.yml/badge.svg"></a>
 <img alt="PHP 8.2+" src="https://img.shields.io/badge/PHP-8.2%2B-777bb4?logo=php&logoColor=white">
 <img alt="Vanilla JS" src="https://img.shields.io/badge/JavaScript-vanilla-f7df1e?logo=javascript&logoColor=black">
 <img alt="No dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-2ea44f">
