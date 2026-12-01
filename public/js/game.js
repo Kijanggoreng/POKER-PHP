@@ -539,7 +539,7 @@ function drawChart(cv, data) {
 /* ---------- starting / resuming ---------- */
 async function startGame() {
   const err = $('#c-err'); err.textContent = '';
-  if (!cfg.stake || !(cfg.level >= 1 && cfg.level <= 9) || cfg.slots.length < 1) { err.textContent = t('cErr'); return; }
+  if (!cfg.stake || !(cfg.level >= 1 && cfg.level <= 10) || cfg.slots.length < 1) { err.textContent = t('cErr'); return; }
   const btn = $('#c-play'); btn.disabled = true;
   try {
     saveCfg();
