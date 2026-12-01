@@ -1,0 +1,14 @@
+# dependencies / build
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+*.zip
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# runtime
+*.log
+sessions/

@@ -1,0 +1,36 @@
+{
+  "name": "kijanggorreng/poker",
+  "description": "Free play-money Texas Hold'em with 14 AI characters, a coach and 10 languages. Play money only. See LICENSE (MIT-based, with a play-money disclaimer).",
+  "type": "project",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Kijanggorreng"
+    }
+  ],
+  "keywords": [
+    "poker",
+    "texas-holdem",
+    "game",
+    "ai",
+    "monte-carlo",
+    "php"
+  ],
+  "require": {
+    "php": ">=8.2",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S localhost:8000",
+    "test": "php tests/run.php",
+    "lint": "find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

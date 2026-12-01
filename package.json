@@ -1,0 +1,20 @@
+{
+  "name": "poker",
+  "version": "1.0.0",
+  "description": "Free play-money Texas Hold'em in PHP + vanilla JS: 14 AI characters, a coach, 10 languages, custom UI controls, installable PWA.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Kijanggorreng",
+  "scripts": {
+    "serve": "php -S localhost:8000",
+    "mock": "python3 tests/e2e/mock_server.py",
+    "lint": "node tools/lint.js",
+    "test": "npm run lint && npm run test:js && npm run test:php && npm run test:ref",
+    "test:js": "node tests/js/i18n.test.js && node tests/js/lines.test.js && node tests/js/ui-smoke.test.js",
+    "test:php": "php tests/run.php",
+    "test:ref": "python3 tests/reference/hand_model.py && python3 tests/reference/engine_model.py",
+    "test:e2e": "python3 tests/e2e/run.py",
+    "screenshots": "SHOTS=1 python3 tests/e2e/run.py"
+  },
+  "engines": { "node": ">=18" }
+}

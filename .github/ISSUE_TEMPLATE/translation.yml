@@ -1,0 +1,11 @@
+name: Translation
+description: Add or improve a language
+labels: [i18n]
+body:
+  - type: input
+    id: lang
+    attributes: { label: Language, placeholder: "Türkçe (tr)" }
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes: { label: Notes, description: "See docs/I18N.md. A pull request with public/js/lang-xx.js is the fastest route." }

@@ -1,0 +1,15 @@
+# Apache: keep source, config and tests private, add security headers, disable listing.
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(src|config|tests|deploy)/ - [F,L]
+  RewriteRule ^(README\.md|Dockerfile|docker-compose\.yml|\.dockerignore)$ - [F,L]
+</IfModule>
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  <FilesMatch "\.(css|js|png|svg|webmanifest)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+php_flag display_errors off

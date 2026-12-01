@@ -1,0 +1,17 @@
+name: Bug report
+description: Something is broken or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Include what you expected instead. }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce }
+  - type: input
+    id: env
+    attributes: { label: "Browser, device, PHP version", placeholder: "Chrome 130 / iPhone 15 / PHP 8.3" }
+  - type: textarea
+    id: console
+    attributes: { label: Console or server log output, render: text }
