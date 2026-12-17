@@ -1,11 +1,11 @@
 {
-  "name": "kijanggorreng/poker",
-  "description": "Free play-money Texas Hold'em with 14 AI characters, a coach and 10 languages. Play money only. See LICENSE (MIT-based, with a play-money disclaimer).",
+  "name": "kijanggoreng/poker",
+  "description": "Free play-money Texas Hold'em with 14 AI characters, a coach and 10 languages. Play money only. See LICENSE and NOTICE.",
   "type": "project",
-  "license": "proprietary",
+  "license": "Apache-2.0",
   "authors": [
     {
-      "name": "Kijanggorreng"
+      "name": "Kijanggoreng"
     }
   ],
   "keywords": [

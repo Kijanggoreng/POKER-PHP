@@ -12,13 +12,13 @@
 <img alt="No dependencies" src="https://img.shields.io/badge/runtime%20dependencies-0-2ea44f">
 <img alt="Languages" src="https://img.shields.io/badge/languages-10-blue">
 <img alt="PWA" src="https://img.shields.io/badge/PWA-installable-5a0fc8">
-<a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Kijanggorreng%20(MIT--based)-d4af37"></a>
+<a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-d4af37"></a>
 <img alt="Play money only" src="https://img.shields.io/badge/play%20money-only-b3202a">
 </p>
 
 > ### Play money only
 > POKER is made to be **played for fun and to learn**: poker, game programming, probability and AI. It has **no real-money features** (no payments, wagering, prizes or cash-outs) and none are intended.
-> If you modify this code, or use it to run, promote or build a **real-money gambling** game, that is entirely **your own risk and responsibility**. The author is not involved and accepts no liability for any money lost or any claim. See [LICENSE](LICENSE).
+> If you modify this code, or use it to run, promote or build a **real-money gambling** game, that is entirely **your own risk and responsibility**. The author is not involved and accepts no liability for any money lost or any claim. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Screenshots
 
@@ -95,7 +95,7 @@ Range reading starts at level 5 and gets sharper every level. **Level 10** (the 
 ## Quick start
 
 ```bash
-git clone https://github.com/Kijanggorreng/POKER-PHP.git
+git clone https://github.com/Kijanggoreng/POKER-PHP.git
 cd POKER-PHP
 php -S localhost:8000          # PHP 8.2+, nothing to install
 ```
@@ -158,6 +158,16 @@ Bug reports, translations and ideas are welcome: see [CONTRIBUTING.md](CONTRIBUT
 
 `poker` `texas-holdem` `poker-ai` `card-game` `game` `php` `javascript` `vanilla-js` `pwa` `i18n` `monte-carlo` `game-ai` `bayesian-inference` `educational` `play-money`
 
+## Donation
+
+This project is free to use (play and code) and modify. If you would like to donate:
+
+**BTC** (native Bitcoin network only, **not** BEP-20 / ERC-20 / TRC-20)
+
+```
+bc1q9p4yswx3zu2tl3mhq45p3y9kdt6vrrdsw54mv6
+```
+
 ## License
 
-[Kijanggorreng License](LICENSE): MIT-based, with a play-money disclaimer. © 2026 Kijanggorreng.
+[Apache License 2.0](LICENSE). © 2026 Kijanggoreng. Disclaimer: see [NOTICE](NOTICE).

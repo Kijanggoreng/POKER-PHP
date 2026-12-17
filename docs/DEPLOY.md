@@ -24,4 +24,4 @@ See `deploy/nginx.conf`: only `main.php` is executable, source folders are denie
 Nonce-based CSP, `X-Frame-Options: DENY`, `nosniff`, same-origin referrer policy, CSRF guard (custom `X-Poker` header on every POST), 20 KB body cap, 60 requests / 10 s per session, strict server-side validation (stakes, levels, opponents, names, avatars), names inserted as text only.
 
 ## Legal note
-This project is for play money only. If you host a public instance, keep the play-money notice visible. Using it for real-money gambling is outside what the author supports (see LICENSE).
+This project is for play money only. If you host a public instance, keep the play-money notice visible. Using it for real-money gambling is outside what the author supports (see NOTICE).

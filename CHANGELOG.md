@@ -13,4 +13,4 @@ All notable changes are documented here. Format based on [Keep a Changelog](http
 - Tests: PHP, JS/i18n, Python reference models, Playwright end-to-end; GitHub Actions CI.
 
 ### Notes
-- Play money only. See LICENSE for the play-money disclaimer.
+- Play money only. See NOTICE for the play-money disclaimer.

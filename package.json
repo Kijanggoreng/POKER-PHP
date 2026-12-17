@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Free play-money Texas Hold'em in PHP + vanilla JS: 14 AI characters, a coach, 10 languages, custom UI controls, installable PWA.",
   "private": true,
-  "license": "SEE LICENSE IN LICENSE",
-  "author": "Kijanggorreng",
+  "license": "Apache-2.0",
+  "author": "Kijanggoreng",
   "scripts": {
     "serve": "php -S localhost:8000",
     "mock": "python3 tests/e2e/mock_server.py",

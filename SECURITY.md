@@ -10,4 +10,4 @@ Please **do not open a public issue**. Use GitHub's private advisory form: *Secu
 Session handling, input validation, XSS / CSRF, request limits, and anything that lets a client see hidden cards or alter game state illegally. The built-in protections are listed in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## Not in scope
-Using the code for real-money gambling is outside what the author supports (see LICENSE); issues arising from such modifications are not accepted.
+Using the code for real-money gambling is outside what the author supports (see NOTICE); issues arising from such modifications are not accepted.

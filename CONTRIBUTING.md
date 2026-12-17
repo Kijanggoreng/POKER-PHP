@@ -4,7 +4,7 @@ Thanks for helping! POKER is a learning-friendly project, so small, clear change
 
 ## Setup
 ```bash
-git clone https://github.com/Kijanggorreng/poker.git && cd poker
+git clone https://github.com/Kijanggoreng/POKER-PHP.git && cd POKER-PHP
 php -S localhost:8000                 # play
 npm run mock                          # or: UI work without PHP (simulated backend)
 npm test                              # lint + JS + PHP + reference models
