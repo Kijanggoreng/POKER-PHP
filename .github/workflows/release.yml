@@ -17,7 +17,7 @@ jobs:
         run: |
           git archive --format=zip --prefix=POKER/ -o "POKER-${GITHUB_REF_NAME}.zip" HEAD
           git archive --format=tar.gz --prefix=POKER/ -o "POKER-${GITHUB_REF_NAME}.tar.gz" HEAD
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         with:
           body_path: docs/releases/${{ github.ref_name }}.md
           files: |
